@@ -5,6 +5,7 @@
 
 ### Contents
 ## Watch KPMG OT
+(OT 이미지 추가)
 
 ## Discuss future plans
 # Milestone
